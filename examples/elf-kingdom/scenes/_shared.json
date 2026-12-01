@@ -1,0 +1,21 @@
+{
+  "label": "場景背景",
+  "positive": "scenery, no humans, detailed background, wide shot, masterpiece landscape",
+  "negative": "1girl, 1boy, people, character, person, simple background, white background",
+  "overrides": {
+    "width": 1216,
+    "height": 832,
+    "hires": {
+      "enabled": true
+    },
+    "face": {
+      "enabled": false
+    },
+    "hand": {
+      "enabled": false
+    },
+    "background": {
+      "enabled": false
+    }
+  }
+}

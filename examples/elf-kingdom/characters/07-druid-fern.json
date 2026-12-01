@@ -1,0 +1,20 @@
+{
+  "name": "森林德魯伊 芬 Fern",
+  "positive": "1girl, elf, pointy ears, petite, green hair, twin braids, orange eyes, energetic, leaf-pattern tunic, brown shorts, flower hair ornament, wooden staff with vines",
+  "negative": "1boy, male focus, multiple girls",
+  "count": 1,
+  "variants": [
+    {
+      "name": "立繪",
+      "positive": "standing, holding staff, grin"
+    },
+    {
+      "name": "施法",
+      "positive": "casting spell, vines, leaves swirling, green magic"
+    },
+    {
+      "name": "跳躍",
+      "positive": "jumping, arms up, open mouth smile"
+    }
+  ]
+}

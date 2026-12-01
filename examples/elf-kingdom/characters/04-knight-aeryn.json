@@ -1,0 +1,20 @@
+{
+  "name": "騎士團長 艾琳 Aeryn",
+  "positive": "1girl, elf, pointy ears, red hair, high ponytail, amber eyes, serious expression, silver plate armor, green cape, rapier, armored boots, tall",
+  "negative": "1boy, male focus, multiple girls",
+  "count": 1,
+  "variants": [
+    {
+      "name": "立繪",
+      "positive": "standing, hand on rapier hilt"
+    },
+    {
+      "name": "戰鬥",
+      "positive": "fighting stance, rapier thrust, dynamic pose"
+    },
+    {
+      "name": "卸甲",
+      "positive": "standing, armor removed, white shirt, smile, ponytail sway"
+    }
+  ]
+}

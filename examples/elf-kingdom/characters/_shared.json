@@ -1,0 +1,21 @@
+{
+  "label": "人物立繪",
+  "positive": "solo, full body, simple background, white background, looking at viewer",
+  "negative": "multiple people, multiple views, character sheet, reference sheet, detailed background, cropped, out of frame",
+  "overrides": {
+    "width": 832,
+    "height": 1216,
+    "hires": {
+      "enabled": true
+    },
+    "face": {
+      "enabled": true
+    },
+    "hand": {
+      "enabled": true
+    },
+    "background": {
+      "enabled": true
+    }
+  }
+}

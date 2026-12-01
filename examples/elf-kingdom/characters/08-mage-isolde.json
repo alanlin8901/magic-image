@@ -1,0 +1,20 @@
+{
+  "name": "宮廷魔導師 伊索德 Isolde",
+  "positive": "1girl, elf, pointy ears, long dark blue hair, round glasses, purple eyes, purple mage robe, star embroidery, holding open spellbook, scholar",
+  "negative": "1boy, male focus, multiple girls",
+  "count": 1,
+  "variants": [
+    {
+      "name": "立繪",
+      "positive": "standing, reading book"
+    },
+    {
+      "name": "講解",
+      "positive": "standing, index finger raised, explaining, adjusting glasses"
+    },
+    {
+      "name": "施法",
+      "positive": "casting spell, floating books, blue magic runes"
+    }
+  ]
+}

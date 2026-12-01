@@ -1,0 +1,20 @@
+{
+  "name": "暗精靈刺客 妮克絲 Nyx",
+  "positive": "1girl, dark elf, dark skin, pointy ears, short white hair, red eyes, smirk, black hooded assassin outfit, black scarf, dual daggers, fingerless gloves, thigh boots",
+  "negative": "1boy, male focus, multiple girls",
+  "count": 1,
+  "variants": [
+    {
+      "name": "立繪",
+      "positive": "standing, arms crossed"
+    },
+    {
+      "name": "襲擊",
+      "positive": "crouching, holding daggers, hood up, glowing eyes"
+    },
+    {
+      "name": "嘲諷",
+      "positive": "standing, tongue out, hand on hip"
+    }
+  ]
+}

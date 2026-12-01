@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MagicImage｜批量生成</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/batch.js" type="module"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="mark" aria-hidden="true">✦</span> MagicImage</div>
+    <nav class="nav"><a href="/">單張生成</a><a href="/batch" aria-current="page">批量生成</a><a href="/compose">照片合成</a></nav>
+    <div class="connection"><span id="connection" role="status">正在連線至 ComfyUI</span><button id="reconnect" type="button" hidden>重新連線</button></div>
+  </header>
+  <main>
+    <h1>批量生成</h1>
+    <div class="workspace">
+      <form class="panel controls" novalidate>
+        <h2>提示詞來源</h2>
+        <p class="hint">選擇一個資料夾：每個 <code>.json</code> 是一個人物或場景（含 <code>positive</code>／<code>negative</code>），每個子資料夾是一種類型，資料夾裡的 <code>_shared.json</code> 是該類型的共用前綴。</p>
+        <div class="presets">
+          <label class="file-button primary">選擇資料夾<input id="pick-folder" type="file" webkitdirectory multiple></label>
+          <label class="file-button">選擇 JSON 檔<input id="pick-files" type="file" accept=".json,application/json" multiple></label>
+          <button id="clear" type="button">清除</button>
+        </div>
+        <p id="source-info" class="muted"></p>
+        <ul id="load-errors" class="load-errors" hidden></ul>
+        <div id="source" class="source"></div>
+        <details class="param-section" id="global-prefix">
+          <summary>全域前綴（模型品質標籤）</summary>
+          <p class="hint">加在所有資料夾共用前綴之前，適合放模型專用的品質標籤，可按下方「加入此模型的品質標籤」。</p>
+          <label for="positive-prefix">正面</label>
+          <textarea id="positive-prefix" maxlength="4000" rows="2"></textarea>
+          <div id="negative-fields">
+            <label for="negative-prefix">負面</label>
+            <textarea id="negative-prefix" maxlength="4000" rows="2"></textarea>
+          </div>
+        </details>
+        <div class="settings-row">
+          <div><label for="folder">輸出資料夾</label><input id="folder" maxlength="60" placeholder="自動以來源資料夾＋時間命名"></div>
+          <div><label class="check" style="margin-top:2rem"><input id="auto-translate" type="checkbox"> 自動中翻英</label></div>
+        </div>
+        <small class="hint">Seed 留空時每張隨機；填入時所有項目從同一個 Seed 開始（同項目第 n 張 +n），JSON 裡的 seed 會優先使用。</small>
+        <div id="settings" hidden></div>
+        <p id="workflow-note" hidden>目前使用匯入的工作流，生圖參數由該工作流設定。</p>
+        <button class="generate" disabled>開始批量生成</button>
+        <p id="message" role="alert" hidden></p>
+      </form>
+      <section class="panel preview" aria-labelledby="preview-title">
+        <div class="preview-header">
+          <h2 id="preview-title">批量結果</h2>
+          <div class="presets tight">
+            <span id="job" role="status"></span>
+            <button id="stop" type="button" hidden>停止並取消剩下的</button>
+            <button id="clear-results" type="button" hidden>清除結果</button>
+          </div>
+        </div>
+        <progress id="progress" max="1" value="0" hidden></progress>
+        <div id="results" class="batch-results">
+          <div class="empty"><span aria-hidden="true">▧</span><p>每個項目的結果會依序顯示在這裡</p></div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

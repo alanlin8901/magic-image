@@ -1,0 +1,20 @@
+{
+  "name": "莉莉安公主 Princess Lirien",
+  "positive": "1girl, elf, pointy ears, young, long wavy blonde hair, green eyes, flower crown, light green princess dress, white frills, detached sleeves, bright smile",
+  "negative": "1boy, male focus, multiple girls",
+  "count": 1,
+  "variants": [
+    {
+      "name": "立繪",
+      "positive": "standing, hands clasped"
+    },
+    {
+      "name": "開心",
+      "positive": "standing, laughing, one eye closed, peace sign"
+    },
+    {
+      "name": "害羞",
+      "positive": "standing, blush, looking away, holding flower"
+    }
+  ]
+}

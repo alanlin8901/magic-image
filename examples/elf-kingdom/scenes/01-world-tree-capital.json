@@ -1,0 +1,14 @@
+{
+  "name": "世界樹王都 Sylvarion",
+  "positive": "giant world tree, elven city built into tree, spiral wooden bridges, glowing lanterns, waterfalls, lush forest, elegant white architecture",
+  "variants": [
+    {
+      "name": "白天",
+      "positive": "daytime, sunlight, blue sky, light rays"
+    },
+    {
+      "name": "夜晚",
+      "positive": "night, starry sky, fireflies, glowing windows"
+    }
+  ]
+}

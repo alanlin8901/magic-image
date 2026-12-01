@@ -1,0 +1,20 @@
+{
+  "name": "希瓦莉亞女王 Queen Sylvaria",
+  "positive": "mature female, elf, pointy ears, very long silver hair, golden eyes, gentle smile, silver tiara with emerald, white and gold royal gown, long sleeves, elegant, holding scepter",
+  "negative": "1boy, male focus, multiple girls",
+  "count": 1,
+  "variants": [
+    {
+      "name": "立繪",
+      "positive": "standing, regal"
+    },
+    {
+      "name": "溫柔",
+      "positive": "standing, kind smile, hand on chest"
+    },
+    {
+      "name": "施法",
+      "positive": "casting spell, glowing magic circle, light particles"
+    }
+  ]
+}

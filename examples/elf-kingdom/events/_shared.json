@@ -1,0 +1,21 @@
+{
+  "label": "劇情 CG",
+  "positive": "detailed background, cinematic lighting, depth of field, dramatic angle",
+  "negative": "simple background, white background, multiple views, character sheet, extra people",
+  "overrides": {
+    "width": 1216,
+    "height": 832,
+    "hires": {
+      "enabled": true
+    },
+    "face": {
+      "enabled": true
+    },
+    "hand": {
+      "enabled": true
+    },
+    "background": {
+      "enabled": false
+    }
+  }
+}

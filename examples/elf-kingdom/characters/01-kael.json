@@ -1,0 +1,20 @@
+{
+  "name": "凱爾 Kael（男主角）",
+  "positive": "1boy, male focus, young man, human, short messy black hair, blue eyes, determined expression, dark blue traveler cloak, brown leather armor, white shirt, longsword at hip, leather gloves, boots",
+  "negative": "1girl, female, breasts, long hair, multiple boys",
+  "count": 2,
+  "variants": [
+    {
+      "name": "立繪",
+      "positive": "standing, hand on sword hilt"
+    },
+    {
+      "name": "微笑",
+      "positive": "standing, smile, waving"
+    },
+    {
+      "name": "戰鬥",
+      "positive": "fighting stance, sword drawn, dynamic pose, wind"
+    }
+  ]
+}

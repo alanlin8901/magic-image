@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MagicImage｜文字生圖工作室</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="mark" aria-hidden="true">✦</span> MagicImage</div>
+    <nav class="nav"><a href="/" aria-current="page">單張生成</a><a href="/batch">批量生成</a><a href="/compose">照片合成</a></nav>
+    <div class="connection"><span id="connection" role="status">正在連線至 ComfyUI</span><button id="reconnect" type="button" hidden>重新連線</button></div>
+  </header>
+  <main>
+    <h1>文字生圖工作室</h1>
+    <div class="workspace">
+      <form class="panel controls">
+        <label for="positive-prefix">正面前綴</label>
+        <textarea id="positive-prefix" maxlength="4000" rows="2" placeholder="可按下方「加入此模型的品質標籤」"></textarea>
+        <label for="prompt">正面提示詞</label>
+        <textarea id="prompt" maxlength="4000" placeholder="例如：雨後的台北巷弄，霓虹倒映在柏油路上"></textarea>
+        <div id="negative-fields">
+          <label for="negative-prefix">負面前綴</label>
+          <textarea id="negative-prefix" maxlength="4000" rows="2" placeholder="例如：low quality, watermark"></textarea>
+          <label for="negative">負面提示詞</label>
+          <textarea id="negative" maxlength="4000" rows="2" placeholder="例如：模糊、文字"></textarea>
+        </div>
+        <div class="presets">
+          <label class="check"><input id="auto-translate" type="checkbox"> 生成前自動中翻英</label>
+          <button id="translate" type="button">立即翻成英文</button>
+        </div>
+        <details id="library">
+          <summary>提示詞收藏</summary>
+          <div class="settings-row">
+            <div><label for="preset-name">收藏名稱</label><input id="preset-name" maxlength="80"></div>
+            <div><label for="saved-prompts">已存提示詞</label><select id="saved-prompts"></select></div>
+          </div>
+          <div class="presets">
+            <button id="save-prompt" type="button">另存目前提示詞</button>
+            <button id="load-prompt" type="button">載入</button>
+            <button id="delete-prompt" type="button">刪除</button>
+          </div>
+        </details>
+        <p id="prompt-status" role="status" hidden></p>
+        <div id="settings" hidden></div>
+        <p id="workflow-note" hidden>目前使用匯入的工作流，生圖參數由該工作流設定。</p>
+        <button class="generate" disabled>生成圖片</button>
+        <p id="message" role="alert" hidden></p>
+      </form>
+      <section class="panel preview" aria-labelledby="preview-title">
+        <div class="preview-header"><h2 id="preview-title">圖片預覽</h2><span id="job" role="status"></span></div>
+        <div id="results" class="results">
+          <div class="empty"><span aria-hidden="true">▧</span><p>生成的圖片會顯示在這裡</p></div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

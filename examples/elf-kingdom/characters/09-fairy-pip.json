@@ -1,0 +1,20 @@
+{
+  "name": "妖精嚮導 皮普 Pip",
+  "positive": "1girl, fairy, minigirl, tiny, pink short hair, butterfly wings, glowing wings, sparkles, flower petal dress, happy",
+  "negative": "1boy, male focus, multiple girls, giant",
+  "count": 1,
+  "variants": [
+    {
+      "name": "立繪",
+      "positive": "flying, waving"
+    },
+    {
+      "name": "驚訝",
+      "positive": "flying, surprised, open mouth"
+    },
+    {
+      "name": "睡覺",
+      "positive": "sleeping, curled up, on a flower"
+    }
+  ]
+}

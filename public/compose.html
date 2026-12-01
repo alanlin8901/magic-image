@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MagicImage｜照片合成</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/compose.js" type="module"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="mark" aria-hidden="true">✦</span> MagicImage</div>
+    <nav class="nav"><a href="/">單張生成</a><a href="/batch">批量生成</a><a href="/compose" aria-current="page">照片合成</a></nav>
+    <div class="connection"><span id="connection" role="status">正在確認合成模型</span><button id="reconnect" type="button" hidden>重新連線</button></div>
+  </header>
+  <main>
+    <h1>照片合成</h1>
+    <div class="workspace">
+      <form class="panel controls compose-controls">
+        <label for="portrait">人物照片</label>
+        <input id="portrait" type="file" accept="image/jpeg,image/png,image/webp" aria-describedby="photo-hint" required>
+        <small id="photo-hint" class="hint">JPG、PNG 或 WebP，最多 20 MB。送出時會將照片上傳到目前連線的 ComfyUI。</small>
+        <img id="original" class="original-portrait" alt="原始人物照片" hidden>
+        <label for="prompt">場景提示詞</label>
+        <textarea id="prompt" maxlength="4000" placeholder="例如：站在雨後的東京街頭，霓虹倒映在路面上，夜間街拍" required></textarea>
+        <button class="generate" disabled>去背並生成照片</button>
+        <p id="message" role="alert" hidden></p>
+      </form>
+      <section class="panel preview" aria-labelledby="preview-title">
+        <div class="preview-header"><h2 id="preview-title">合成照片</h2><span id="job" role="status"></span></div>
+        <div id="results" class="results">
+          <div class="empty"><span aria-hidden="true">▧</span><p>生成的照片會顯示在這裡</p></div>
+        </div>
+        <section id="cutout" class="compose-cutout" aria-labelledby="cutout-title" hidden>
+          <h2 id="cutout-title">人物去背</h2>
+          <div id="cutout-result"></div>
+        </section>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
