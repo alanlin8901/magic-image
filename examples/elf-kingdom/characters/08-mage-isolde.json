@@ -1,0 +1,20 @@
+{
+  "name": "Court Mage Isolde",
+  "positive": "1girl, elf, pointy ears, long dark blue hair, round glasses, purple eyes, purple mage robe, star embroidery, holding open spellbook, scholar",
+  "negative": "1boy, male focus, multiple girls",
+  "count": 1,
+  "variants": [
+    {
+      "name": "Portrait",
+      "positive": "standing, reading book"
+    },
+    {
+      "name": "Lecturing",
+      "positive": "standing, index finger raised, explaining, adjusting glasses"
+    },
+    {
+      "name": "Casting",
+      "positive": "casting spell, floating books, blue magic runes"
+    }
+  ]
+}

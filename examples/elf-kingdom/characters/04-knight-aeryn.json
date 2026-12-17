@@ -1,0 +1,20 @@
+{
+  "name": "Knight Commander Aeryn",
+  "positive": "1girl, elf, pointy ears, red hair, high ponytail, amber eyes, serious expression, silver plate armor, green cape, rapier, armored boots, tall",
+  "negative": "1boy, male focus, multiple girls",
+  "count": 1,
+  "variants": [
+    {
+      "name": "Portrait",
+      "positive": "standing, hand on rapier hilt"
+    },
+    {
+      "name": "Combat",
+      "positive": "fighting stance, rapier thrust, dynamic pose"
+    },
+    {
+      "name": "Armor off",
+      "positive": "standing, armor removed, white shirt, smile, ponytail sway"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Queen Sylvaria",
+  "positive": "mature female, elf, pointy ears, very long silver hair, golden eyes, gentle smile, silver tiara with emerald, white and gold royal gown, long sleeves, elegant, holding scepter",
+  "negative": "1boy, male focus, multiple girls",
+  "count": 1,
+  "variants": [
+    {
+      "name": "Portrait",
+      "positive": "standing, regal"
+    },
+    {
+      "name": "Gentle",
+      "positive": "standing, kind smile, hand on chest"
+    },
+    {
+      "name": "Casting",
+      "positive": "casting spell, glowing magic circle, light particles"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Fairy Guide Pip",
+  "positive": "1girl, fairy, minigirl, tiny, pink short hair, butterfly wings, glowing wings, sparkles, flower petal dress, happy",
+  "negative": "1boy, male focus, multiple girls, giant",
+  "count": 1,
+  "variants": [
+    {
+      "name": "Portrait",
+      "positive": "flying, waving"
+    },
+    {
+      "name": "Surprised",
+      "positive": "flying, surprised, open mouth"
+    },
+    {
+      "name": "Sleeping",
+      "positive": "sleeping, curled up, on a flower"
+    }
+  ]
+}

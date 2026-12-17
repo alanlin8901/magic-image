@@ -1,0 +1,20 @@
+{
+  "name": "Princess Lirien",
+  "positive": "1girl, elf, pointy ears, young, long wavy blonde hair, green eyes, flower crown, light green princess dress, white frills, detached sleeves, bright smile",
+  "negative": "1boy, male focus, multiple girls",
+  "count": 1,
+  "variants": [
+    {
+      "name": "Portrait",
+      "positive": "standing, hands clasped"
+    },
+    {
+      "name": "Happy",
+      "positive": "standing, laughing, one eye closed, peace sign"
+    },
+    {
+      "name": "Shy",
+      "positive": "standing, blush, looking away, holding flower"
+    }
+  ]
+}

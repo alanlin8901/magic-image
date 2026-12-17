@@ -1,0 +1,14 @@
+{
+  "name": "World Tree Capital Sylvarion",
+  "positive": "giant world tree, elven city built into tree, spiral wooden bridges, glowing lanterns, waterfalls, lush forest, elegant white architecture",
+  "variants": [
+    {
+      "name": "Day",
+      "positive": "daytime, sunlight, blue sky, light rays"
+    },
+    {
+      "name": "Night",
+      "positive": "night, starry sky, fireflies, glowing windows"
+    }
+  ]
+}

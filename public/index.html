@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MagicImage | Text-to-Image Studio</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="mark" aria-hidden="true">✦</span> MagicImage</div>
+    <nav class="nav"><a href="/" aria-current="page">Single</a><a href="/batch">Batch</a><a href="/compose">Compose</a></nav>
+    <div class="connection"><span id="connection" role="status">Connecting to ComfyUI</span><button id="reconnect" type="button" hidden>Reconnect</button></div>
+  </header>
+  <main>
+    <h1>Text-to-Image Studio</h1>
+    <div class="workspace">
+      <form class="panel controls">
+        <label for="positive-prefix">Positive prefix</label>
+        <textarea id="positive-prefix" maxlength="4000" rows="2" placeholder="Use “Add this model’s quality tags” below"></textarea>
+        <label for="prompt">Positive prompt</label>
+        <textarea id="prompt" maxlength="4000" placeholder="For example: a Taipei alley after rain, neon reflected on the asphalt"></textarea>
+        <div id="negative-fields">
+          <label for="negative-prefix">Negative prefix</label>
+          <textarea id="negative-prefix" maxlength="4000" rows="2" placeholder="For example: low quality, watermark"></textarea>
+          <label for="negative">Negative prompt</label>
+          <textarea id="negative" maxlength="4000" rows="2" placeholder="For example: blurry, text"></textarea>
+        </div>
+        <div class="presets">
+          <label class="check"><input id="auto-translate" type="checkbox"> Translate Chinese to English before generating</label>
+          <button id="translate" type="button">Translate to English now</button>
+        </div>
+        <details id="library">
+          <summary>Saved prompts</summary>
+          <div class="settings-row">
+            <div><label for="preset-name">Name</label><input id="preset-name" maxlength="80"></div>
+            <div><label for="saved-prompts">Saved</label><select id="saved-prompts"></select></div>
+          </div>
+          <div class="presets">
+            <button id="save-prompt" type="button">Save current prompts</button>
+            <button id="load-prompt" type="button">Load</button>
+            <button id="delete-prompt" type="button">Delete</button>
+          </div>
+        </details>
+        <p id="prompt-status" role="status" hidden></p>
+        <div class="workflow-row" id="workflow-row" hidden>
+          <label for="workflow">Workflow</label>
+          <select id="workflow" aria-describedby="workflow-note"></select>
+        </div>
+        <div id="settings" hidden></div>
+        <p id="workflow-note" class="hint" role="status" hidden></p>
+        <button class="generate" disabled>Generate</button>
+        <p id="message" role="alert" hidden></p>
+      </form>
+      <section class="panel preview" aria-labelledby="preview-title">
+        <div class="preview-header"><h2 id="preview-title">Preview</h2><span id="job" role="status"></span></div>
+        <div id="results" class="results">
+          <div class="empty"><span aria-hidden="true">▧</span><p>Generated images appear here</p></div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

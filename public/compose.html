@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MagicImage | Photo Compose</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/compose.js" type="module"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="mark" aria-hidden="true">✦</span> MagicImage</div>
+    <nav class="nav"><a href="/">Single</a><a href="/batch">Batch</a><a href="/compose" aria-current="page">Compose</a></nav>
+    <div class="connection"><span id="connection" role="status">Checking the compose models</span><button id="reconnect" type="button" hidden>Reconnect</button></div>
+  </header>
+  <main>
+    <h1>Photo Compose</h1>
+    <div class="workspace">
+      <form class="panel controls compose-controls">
+        <label for="portrait">Photo of a person</label>
+        <input id="portrait" type="file" accept="image/jpeg,image/png,image/webp" aria-describedby="photo-hint" required>
+        <small id="photo-hint" class="hint">JPG, PNG or WebP, up to 20 MB. The photo is uploaded to the connected ComfyUI when you submit.</small>
+        <img id="original" class="original-portrait" alt="Original photo" hidden>
+        <label for="prompt">Scene prompt</label>
+        <textarea id="prompt" maxlength="4000" placeholder="For example: standing on a Tokyo street after rain, neon reflected on the road, night street photo" required></textarea>
+        <button class="generate" disabled>Remove background and generate</button>
+        <p id="message" role="alert" hidden></p>
+      </form>
+      <section class="panel preview" aria-labelledby="preview-title">
+        <div class="preview-header"><h2 id="preview-title">Composed photo</h2><span id="job" role="status"></span></div>
+        <div id="results" class="results">
+          <div class="empty"><span aria-hidden="true">▧</span><p>Generated photos appear here</p></div>
+        </div>
+        <section id="cutout" class="compose-cutout" aria-labelledby="cutout-title" hidden>
+          <h2 id="cutout-title">Cutout</h2>
+          <div id="cutout-result"></div>
+        </section>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

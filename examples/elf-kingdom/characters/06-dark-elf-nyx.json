@@ -1,0 +1,20 @@
+{
+  "name": "Dark Elf Assassin Nyx",
+  "positive": "1girl, dark elf, dark skin, pointy ears, short white hair, red eyes, smirk, black hooded assassin outfit, black scarf, dual daggers, fingerless gloves, thigh boots",
+  "negative": "1boy, male focus, multiple girls",
+  "count": 1,
+  "variants": [
+    {
+      "name": "Portrait",
+      "positive": "standing, arms crossed"
+    },
+    {
+      "name": "Strike",
+      "positive": "crouching, holding daggers, hood up, glowing eyes"
+    },
+    {
+      "name": "Taunt",
+      "positive": "standing, tongue out, hand on hip"
+    }
+  ]
+}

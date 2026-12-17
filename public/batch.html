@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MagicImage | Batch Generation</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/batch.js" type="module"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="mark" aria-hidden="true">✦</span> MagicImage</div>
+    <nav class="nav"><a href="/">Single</a><a href="/batch" aria-current="page">Batch</a><a href="/compose">Compose</a></nav>
+    <div class="connection"><span id="connection" role="status">Connecting to ComfyUI</span><button id="reconnect" type="button" hidden>Reconnect</button></div>
+  </header>
+  <main>
+    <h1>Batch Generation</h1>
+    <div class="workspace">
+      <form class="panel controls" novalidate>
+        <h2>Prompt source</h2>
+        <p class="hint">Choose a folder. Each <code>.json</code> file is one character or scene (with <code>positive</code> / <code>negative</code>), each subfolder is a type, and a folder’s <code>_shared.json</code> holds the shared prefix for that type.</p>
+        <div class="presets">
+          <label class="file-button primary">Choose folder<input id="pick-folder" type="file" webkitdirectory multiple></label>
+          <label class="file-button">Choose JSON files<input id="pick-files" type="file" accept=".json,application/json" multiple></label>
+          <button id="clear" type="button">Clear</button>
+        </div>
+        <p id="source-info" class="muted"></p>
+        <ul id="load-errors" class="load-errors" hidden></ul>
+        <div id="source" class="source"></div>
+        <details class="param-section" id="global-prefix">
+          <summary>Global prefix (model quality tags)</summary>
+          <p class="hint">Added before every folder’s shared prefix. A good place for model-specific quality tags; use “Add this model’s quality tags” below.</p>
+          <label for="positive-prefix">Positive</label>
+          <textarea id="positive-prefix" maxlength="4000" rows="2"></textarea>
+          <div id="negative-fields">
+            <label for="negative-prefix">Negative</label>
+            <textarea id="negative-prefix" maxlength="4000" rows="2"></textarea>
+          </div>
+        </details>
+        <div class="settings-row">
+          <div><label for="folder">Output folder</label><input id="folder" maxlength="60" placeholder="Defaults to the source folder name plus the time"></div>
+          <div><label class="check" style="margin-top:2rem"><input id="auto-translate" type="checkbox"> Translate Chinese to English</label></div>
+        </div>
+        <small class="hint">Leave Seed empty for a random seed per image. If set, every item starts from that seed (the nth image of an item adds n). A seed in the JSON takes priority.</small>
+        <div class="workflow-row" id="workflow-row" hidden>
+          <label for="workflow">Workflow</label>
+          <select id="workflow" aria-describedby="workflow-note"></select>
+        </div>
+        <div id="settings" hidden></div>
+        <p id="workflow-note" class="hint" role="status" hidden></p>
+        <button class="generate" disabled>Start batch</button>
+        <p id="message" role="alert" hidden></p>
+      </form>
+      <section class="panel preview" aria-labelledby="preview-title">
+        <div class="preview-header">
+          <h2 id="preview-title">Batch results</h2>
+          <div class="presets tight">
+            <span id="job" role="status"></span>
+            <button id="stop" type="button" hidden>Stop and cancel the rest</button>
+            <button id="clear-results" type="button" hidden>Clear results</button>
+          </div>
+        </div>
+        <progress id="progress" max="1" value="0" hidden></progress>
+        <div id="results" class="batch-results">
+          <div class="empty"><span aria-hidden="true">▧</span><p>Results for each item appear here in order</p></div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

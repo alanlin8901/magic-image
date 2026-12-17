@@ -1,0 +1,20 @@
+{
+  "name": "High Priestess Elowen",
+  "positive": "1girl, elf, pointy ears, very long white hair, lavender hair tips, pale blue eyes, calm expression, white priestess robe, gold embroidery, sheer veil, holding crystal staff",
+  "negative": "1boy, male focus, multiple girls",
+  "count": 1,
+  "variants": [
+    {
+      "name": "Portrait",
+      "positive": "standing, holding staff with both hands"
+    },
+    {
+      "name": "Praying",
+      "positive": "praying, closed eyes, glowing light"
+    },
+    {
+      "name": "Smile",
+      "positive": "standing, soft smile, head tilt"
+    }
+  ]
+}
